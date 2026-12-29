@@ -1,0 +1,40 @@
+HADOOP RETAIL ANALYTICS - EXPERIMENT 2
+
+Dataset:
+Transactions: 75,000
+Date range: 01-11-2026 to 30-11-2026
+Stores: 20
+Products: 10
+
+MAPREDUCE:
+Map input records: 75,001
+Map output records: 600,000
+Reduce input records: 600,000
+Reduce output records: 101
+Execution status: SUCCESS
+
+BUSINESS RESULTS:
+Total revenue: Rs. 3,160,732,613
+Highest revenue store: BR214
+Highest store revenue: Rs. 162,668,725
+Lowest revenue store: BR209
+Lowest store revenue: Rs. 151,339,152
+Best-selling product: Tablet
+Units sold: 22,998
+Peak sales hour: 22:00
+Sales drop alerts: None
+
+HDFS:
+File size: 5,084,649 bytes
+Block size: 1 MB
+Total blocks: 5
+Replication factor: 1
+Missing blocks: 0
+Corrupt blocks: 0
+Status: HEALTHY
+
+DASHBOARD:
+5 CSV reports and 5 PNG visualizations generated.
+
+RESULT:
+Retail analytics using Hadoop MapReduce completed successfully.

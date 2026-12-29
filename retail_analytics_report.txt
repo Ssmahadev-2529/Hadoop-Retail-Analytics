@@ -1,0 +1,54 @@
+RETAIL SALES ANALYTICS REPORT
+=============================================
+
+TOTAL SUMMARY
+Revenue: 3,160,732,613
+Transactions: 75,000
+
+CATEGORY REVENUE
+-----------------------------------
+Home: 1,106,911,581
+Mobiles: 1,012,650,197
+Electronics: 885,640,377
+Fashion: 149,799,271
+Dairy: 5,731,187
+
+TOP 5 DAILY REVENUE
+-----------------------------------
+2026-11-06: 111,130,168
+2026-11-25: 110,610,786
+2026-11-21: 110,103,313
+2026-11-12: 109,323,464
+2026-11-08: 109,048,261
+
+TOP 5 HOURLY REVENUE
+-----------------------------------
+22: 138,161,464
+16: 138,087,602
+20: 136,375,145
+09: 134,835,763
+02: 134,605,121
+
+TOP 5 PRODUCT REVENUE
+-----------------------------------
+Camera: 672,792,550
+Smartphone: 633,358,161
+Sofa: 558,566,254
+Washing Machine: 548,345,327
+Tablet: 379,292,036
+
+TOP 5 PRODUCT TRANSACTIONS
+-----------------------------------
+Tablet: 22,998 transactions
+Watch: 22,912 transactions
+Milk: 22,732 transactions
+Sofa: 22,632 transactions
+Printer: 22,502 transactions
+
+TOP 5 STORES BY REVENUE
+-----------------------------------
+BR214: 162,668,725
+BR216: 162,023,261
+BR204: 161,399,630
+BR201: 160,049,316
+BR218: 160,039,700
