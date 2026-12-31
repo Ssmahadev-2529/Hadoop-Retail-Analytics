@@ -44,7 +44,12 @@ def resolve_data_paths() -> DataPaths:
     backend_dir = Path(__file__).resolve().parent.parent
     project_root = backend_dir.parent
     original_root = project_root.parent
-    default_data_dir = Path(os.getenv("RETAIL_DATA_DIR", str(project_root / "data")))
+    if os.getenv("RETAIL_DATA_DIR"):
+        default_data_dir = Path(os.environ["RETAIL_DATA_DIR"])
+    elif (project_root / "data" / "part-00000").exists():
+        default_data_dir = project_root / "data"
+    else:
+        default_data_dir = backend_dir / "data"
 
     env_results = os.getenv("RETAIL_RESULTS_FILE")
     if env_results:
